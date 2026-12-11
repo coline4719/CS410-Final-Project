@@ -4,7 +4,7 @@
 
 By Colin Edsey
 
-Presentation included in repo.
+Presentation: https://drive.google.com/file/d/1p4p9ZopWlUnkGTBHiuP0d-FzFZB2YSYX/view?usp=sharing (file is too big to preview, you will probably need to download it.
 ## Introduction
 
 The same Mathematical objects are often given different names in the literature. For example, RC-graphs are also called reduced pipe dreams, and key polynomials are also known as Demazure characters. The goal of this project is to make a search engine that recognizes these objects with different names, and querys for papers mentioning both of them.  
