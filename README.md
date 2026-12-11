@@ -1,7 +1,8 @@
 # CS410-Final-Project
 
 **Mathematical Research Paper Retrieval with LLM assistance**
-Colin Edsey
+
+By Colin Edsey
 ## Introduction
 
 The same Mathematical objects are often given different names in the literature. For example, RC-graphs are also called reduced pipe dreams, and key polynomials are also known as Demazure characters. The goal of this project is to make a search engine that recognizes these objects with different names, and querys for papers mentioning both of them.  
@@ -11,10 +12,10 @@ At a high level, the user inputs their query, an LLM identifies the mathematical
 ## 2. Installation and Usage
 
 ### Requirements
--Python 3
--Google Colab or another tool for Python notebooks
--Gemini API key
--the following Python libraries: arxiv, google-genai, numpy
+- Python 3
+- Google Colab or another tool for Python notebooks
+- Gemini API key
+- the following Python libraries: arxiv, google-genai, numpy
 
 ### How to run
 1. Open `CS410_final.ipynb` in Google Colab or Jupyter Notebook.
